@@ -58,7 +58,6 @@ jobs:
       - run: pnpm test
       - run: pnpm check:questions
       - run: pnpm check:duplicates
-      - run: pnpm update:jobs
       - name: Require release configuration
         env:
           RELEASE_READY: ${{ vars.RELEASE_READY }}
