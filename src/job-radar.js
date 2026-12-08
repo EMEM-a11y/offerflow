@@ -18,14 +18,6 @@ export const JOB_SOURCES = [
     homepage: "https://github.com/jiabaobei/xiaozhao-radar",
     cadence: "内置快照 · 2026-09-03",
     license: "Apache-2.0"
-  },
-  {
-    id: "xixicc2027",
-    name: "2027 届秋招信息汇总",
-    url: assetUrl("data/radar-updates.json"),
-    homepage: "https://github.com/xixicc186/xixicc2027",
-    cadence: "定时检查快照 · 以最近成功更新时间为准",
-    license: "公开数据源"
   }
 ];
 
